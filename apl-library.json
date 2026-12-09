@@ -1,18 +1,19 @@
 {
-  "name": "usb",
-  "version": "1.0.0",
-  "title": "مكتبة usb للغة APL",
-  "description": "الوصول لأجهزة USB. كلمات عربية للغة APL تلف حزمة usb.",
-  "entry": "usb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyusb"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "usb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-usb"
+ "name": "usb",
+ "version": "1.0.0",
+ "title": "مكتبة usb للغة APL",
+ "description": "الوصول لأجهزة USB. كلمات عربية للغة APL تلف حزمة usb.",
+ "entry": "usb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyusb"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "usb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-usb",
+ "package": "usb"
 }
